@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  app:
+    image: alpine:3.20
+    container_name: ledgerly-app-info
+    command: >
+      sh -c "echo 'Ledgerly uses Supabase PostgreSQL via DATABASE_URL.' &&
+             echo 'No local database container is configured in this phase.' &&
+             sleep infinity"
